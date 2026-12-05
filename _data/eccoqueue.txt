@@ -1,24 +1,8 @@
-            647428    jl4459 ADA_arm_   jl4459  R 3-06:01:52      1 cbsuecco11
-            647437      fast RunMathe    df477  R 1-18:56:20      1 cbsuecco14
-            647439      fast RunStata    df477  R 2-15:34:27      1 cbsuecco14
-            649503      fast p1_jue_t   alw327  R    1:29:25      1 cbsuecco13
-            649506      fast p1_jue_q   alw327  R      58:52      1 cbsuecco13
-          649508_1      fast p1_t1_le   alw327  R       3:07      1 cbsuecco09
-          649508_2      fast p1_t1_le   alw327  R       3:07      1 cbsuecco10
-          649508_3      fast p1_t1_le   alw327  R       3:07      1 cbsuecco09
-          649508_4      fast p1_t1_le   alw327  R       3:07      1 cbsuecco10
+            647428    jl4459 ADA_arm_   jl4459  R 3-07:01:52      1 cbsuecco11
+            647437      fast RunMathe    df477  R 1-19:56:20      1 cbsuecco14
+            647439      fast RunStata    df477  R 2-16:34:27      1 cbsuecco14
+            649506      fast p1_jue_q   alw327  R    1:58:52      1 cbsuecco13
+          649508_4      fast p1_t1_le   alw327  R    1:03:07      1 cbsuecco10
             649509 fast,slow p1_jue_t   alw327 PD       0:00      1 (Dependency)
-          649511_1      fast p1_t1_le   alw327  R       3:11      1 cbsuecco13
-          649511_2      fast p1_t1_le   alw327  R       3:11      1 cbsuecco13
-          649511_3      fast p1_t1_le   alw327  R       3:11      1 cbsuecco13
-          649511_4      fast p1_t1_le   alw327  R       3:11      1 cbsuecco13
-          649511_6      fast p1_t1_le   alw327  R       3:11      1 cbsuecco13
+          649511_4      fast p1_t1_le   alw327  R    1:03:11      1 cbsuecco13
             649512 fast,slow p1_jue_t   alw327 PD       0:00      1 (Dependency)
-         649513_10      fast p1_jue_q   alw327  R       3:11      1 cbsuecco10
-         649513_11      fast p1_jue_q   alw327  R       3:11      1 cbsuecco09
-         649513_12      fast p1_jue_q   alw327  R       3:11      1 cbsuecco10
-          649513_4      fast p1_jue_q   alw327  R       3:11      1 cbsuecco14
-          649513_7      fast p1_jue_q   alw327  R       3:11      1 cbsuecco09
-          649513_8      fast p1_jue_q   alw327  R       3:11      1 cbsuecco10
-          649513_9      fast p1_jue_q   alw327  R       3:11      1 cbsuecco09
-            649514 fast,slow p1_jue_q   alw327 PD       0:00      1 (Dependency)
