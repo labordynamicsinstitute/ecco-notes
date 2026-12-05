@@ -1,8 +1,4 @@
-            647428    jl4459 ADA_arm_   jl4459  R 3-07:01:52      1 cbsuecco11
-            647437      fast RunMathe    df477  R 1-19:56:20      1 cbsuecco14
-            647439      fast RunStata    df477  R 2-16:34:27      1 cbsuecco14
-            649506      fast p1_jue_q   alw327  R    1:58:52      1 cbsuecco13
-          649508_4      fast p1_t1_le   alw327  R    1:03:07      1 cbsuecco10
-            649509 fast,slow p1_jue_t   alw327 PD       0:00      1 (Dependency)
-          649511_4      fast p1_t1_le   alw327  R    1:03:11      1 cbsuecco13
-            649512 fast,slow p1_jue_t   alw327 PD       0:00      1 (Dependency)
+            647428    jl4459 ADA_arm_   jl4459  R 3-08:01:52      1 cbsuecco11
+            647437      fast RunMathe    df477  R 1-20:56:20      1 cbsuecco14
+            647439      fast RunStata    df477  R 2-17:34:27      1 cbsuecco14
+            649542      fast p1_t1_le   alw327  R      53:38      1 cbsuecco13
