@@ -1,4 +1,4 @@
-            647428    jl4459 ADA_arm_   jl4459  R 5-11:01:52      1 cbsuecco11
-            647437      fast RunMathe    df477  R 3-23:56:20      1 cbsuecco14
-            651612      slow aearep-1    aw896  R    8:21:58      1 cbsuecco01
-            651613      fast   r10510   dac429  R    5:27:11      1 cbsuecco13
+            647428    jl4459 ADA_arm_   jl4459  R 5-12:01:52      1 cbsuecco11
+            647437      fast RunMathe    df477  R 4-00:56:20      1 cbsuecco14
+            651612      slow aearep-1    aw896  R    9:21:58      1 cbsuecco01
+            651613      fast   r10510   dac429  R    6:27:11      1 cbsuecco13
