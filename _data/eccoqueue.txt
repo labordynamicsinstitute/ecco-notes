@@ -1,3 +1,2 @@
-            647428    jl4459 ADA_arm_   jl4459  R 5-22:01:53      1 cbsuecco11
-            651612      slow aearep-1    aw896  R   19:21:59      1 cbsuecco01
-            651614      fast RunStata    df477  R    6:24:14      1 cbsuecco13
+            651612      slow aearep-1    aw896  R   20:21:58      1 cbsuecco01
+            651614      fast RunStata    df477  R    7:24:13      1 cbsuecco13
