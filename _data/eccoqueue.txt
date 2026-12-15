@@ -1,3 +1,4 @@
-            651614      fast RunStata    df477  R 7-10:24:13      1 cbsuecco13
-            652323      fast RunMathe    df477  R 2-13:55:18      1 cbsuecco14
-            659499      slow aearep-1     lv39  R    1:44:14      1 cbsuecco07
+            651614      fast RunStata    df477  R 7-11:24:13      1 cbsuecco13
+            652323      fast RunMathe    df477  R 2-14:55:18      1 cbsuecco14
+            659503      fast  w69r3cv   alw327  R      13:05      3 cbsuecco[09-10,14]
+            659504      fast   w6724x   alw327 PD       0:00      3 (Dependency)
