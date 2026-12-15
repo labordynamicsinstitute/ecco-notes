@@ -1,5 +1,2 @@
-            651614      fast RunStata    df477  R 6-20:24:13      1 cbsuecco13
-            652323      fast RunMathe    df477  R 1-23:55:18      1 cbsuecco14
-            659453      fast   w62pv2   alw327  R    2:54:14      1 cbsuecco14
-            659472      fast w69desig   alw327  R      17:54      1 cbsuecco13
-            659473      fast   w67ep1   alw327  R       2:07      1 cbsuecco13
+            651614      fast RunStata    df477  R 6-21:24:13      1 cbsuecco13
+            652323      fast RunMathe    df477  R 2-00:55:18      1 cbsuecco14
