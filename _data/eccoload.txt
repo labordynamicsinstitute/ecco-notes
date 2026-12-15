@@ -1,4 +1,4 @@
-As of 2026-12-15 08:00:
+As of 2026-12-15 09:00:
 
 CLUSTER: cbsueccosl01
 PARTITION   AVAIL  TIMELIMIT  NODES  STATE NODELIST
@@ -9,5 +9,5 @@ fast           up   infinite      2    mix cbsuecco[13-14]
 fast           up   infinite      2   idle cbsuecco[09-10]
 lgmem          up   infinite      1   idle cbsuecco02
 interactive    up   infinite      2   idle cbsueccosl[03-04]
-scavenge       up   infinite      1  drain cbsuecco11
-scavenge       up   infinite      1   idle cbsuecco12
+scavenge       up   infinite      1  drain cbsuecco12
+scavenge       up   infinite      1   idle cbsuecco11
