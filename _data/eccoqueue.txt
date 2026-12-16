@@ -1,1 +1,6 @@
-            652323      fast RunMathe    df477  R 3-12:55:19      1 cbsuecco14
+            652323      fast RunMathe    df477  R 3-13:55:18      1 cbsuecco14
+            659584      fast  w67r5b3   alw327  R       0:11      3 cbsuecco[09-10,13]
+            659585      fast w67r5b3a   alw327  R       0:06      1 cbsuecco13
+            659586      slow w67r5b3a   alw327  R       0:06      1 cbsuecco07
+            659587      slow w67r5b3a   alw327  R       0:06      1 cbsuecco01
+            659588      slow w67r5b3a   alw327  R       0:06      1 cbsuecco08
