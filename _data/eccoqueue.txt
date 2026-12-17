@@ -1,2 +1,2 @@
-            659646      slow aearep-1    aw896  R   19:41:40      1 cbsuecco01
-            659686 interacti synthRou   alw327 PD       0:00      1 (QOSMaxCpuPerJobLimit)
+            659646      slow aearep-1    aw896  R   20:41:41      1 cbsuecco01
+            659694      fast synthSin   alw327  R       1:50      1 cbsuecco13
