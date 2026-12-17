@@ -1,2 +1,3 @@
-            659646      slow aearep-1    aw896  R   20:41:41      1 cbsuecco01
-            659694      fast synthSin   alw327  R       1:50      1 cbsuecco13
+            659646      slow aearep-1    aw896  R   21:41:41      1 cbsuecco01
+            659698      fast ll_d1_sh    lz436  R      41:14      1 cbsuecco13
+            659707      slow run_all.    df477  R       7:26      1 cbsuecco07
