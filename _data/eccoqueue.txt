@@ -1,3 +1,2 @@
-            659646      slow aearep-1    aw896  R 1-01:41:40      1 cbsuecco01
-            659707      slow run_all.    df477  R    4:07:25      1 cbsuecco07
-            659722      fast auditSta   alw327  R      38:05      1 cbsuecco13
+            659646      slow aearep-1    aw896  R 1-02:41:40      1 cbsuecco01
+            659707      slow run_all.    df477  R    5:07:25      1 cbsuecco07
