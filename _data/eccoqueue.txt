@@ -1,2 +1,2 @@
-            659646      slow aearep-1    aw896  R 1-03:41:41      1 cbsuecco01
-            659707      slow run_all.    df477  R    6:07:26      1 cbsuecco07
+            659646      slow aearep-1    aw896  R 1-04:41:40      1 cbsuecco01
+            659707      slow run_all.    df477  R    7:07:25      1 cbsuecco07
