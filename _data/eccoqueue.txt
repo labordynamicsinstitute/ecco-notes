@@ -1,2 +1,2 @@
-            659753      slow aearep-1    aw896  R    6:59:54      1 cbsuecco01
-            659777      fast nextSpac   alw327  R      19:21      1 cbsuecco13
+            659753      slow aearep-1    aw896  R    7:59:54      1 cbsuecco01
+            659779      fast  refs243   alw327  R      15:26      1 cbsuecco13
