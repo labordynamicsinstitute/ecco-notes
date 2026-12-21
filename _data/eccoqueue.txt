@@ -1,2 +1,1 @@
-            659860      fast run_all.    df477  R   15:49:01      1 cbsuecco13
-            659872      slow aearep-1    aw896  R       5:52      1 cbsuecco01
+            659872      slow aearep-1    aw896  R    1:05:52      1 cbsuecco01
