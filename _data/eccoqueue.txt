@@ -1,3 +1,2 @@
-            659859      fast RunStata    df477  R    1:03:47      1 cbsuecco13
-            659860      fast run_all.    df477  R      49:01      1 cbsuecco13
-            659864      slow build_al    df477  R       5:59      1 cbsuecco07
+            659859      fast RunStata    df477  R    2:03:47      1 cbsuecco13
+            659860      fast run_all.    df477  R    1:49:01      1 cbsuecco13
