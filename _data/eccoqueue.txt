@@ -1,4 +1,3 @@
             659916      fast aearep-8     lv39 PD       0:00      1 (Dependency)
-         660406_50      slow aearep-8     lv39  R    6:04:11      1 cbsuecco01
-         660406_52      slow aearep-8     lv39  R    6:04:11      1 cbsuecco08
-            660431      slow aearep-1    aw896  R    3:12:08      1 cbsuecco01
+         660406_50      slow aearep-8     lv39  R    7:04:11      1 cbsuecco01
+            660431      slow aearep-1    aw896  R    4:12:08      1 cbsuecco01
