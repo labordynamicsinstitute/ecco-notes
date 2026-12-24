@@ -1,4 +1,3 @@
-            660431      slow aearep-1    aw896  R   10:12:08      1 cbsuecco01
-            660460      slow RunStata    df477  R      11:00      1 cbsuecco07
-            660461      slow build_al    df477  R       7:12      1 cbsuecco07
-            660462      fast P2W50F03   alw327  R       5:26      1 cbsuecco13
+            660431      slow aearep-1    aw896  R   11:12:08      1 cbsuecco01
+            660460      slow RunStata    df477  R    1:11:00      1 cbsuecco07
+            660464      slow build_al    df477  R       8:16      1 cbsuecco07
