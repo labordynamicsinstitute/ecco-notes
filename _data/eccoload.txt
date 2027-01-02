@@ -1,9 +1,8 @@
-As of 2027-01-02 03:00:
+As of 2027-01-02 04:00:
 
 CLUSTER: cbsueccosl01
 PARTITION   AVAIL  TIMELIMIT  NODES  STATE NODELIST
-slow*          up   infinite      1    mix cbsuecco01
-slow*          up   infinite      2   idle cbsuecco[07-08]
+slow*          up   infinite      3   idle cbsuecco[01,07-08]
 fast           up   infinite      1 drain* cbsuecco09
 fast           up   infinite      1  down* cbsuecco10
 fast           up   infinite      2   idle cbsuecco[13-14]
